@@ -5,7 +5,6 @@
 !/.gitignore
 !/README.md
 !/project-hlapanis/
-!/email-script/
 
 # --- 3. Αποκλεισμοί μέσα στους επιτρεπόμενους φακέλους ---
 # Μυστικά & προσωπικοί κανόνες
@@ -21,6 +20,8 @@ exported-emails/
 
 # Ενδιάμεσες, υπερκερασμένες ανωνυμοποιήσεις
 samples_second_try/
+# Αντίγραφα των samples που φτιάχνει το email-script (ΔΕΝ ανεβαίνουν)
+clean_emails/
 
 # Python / Virtual Environments
 __pycache__/

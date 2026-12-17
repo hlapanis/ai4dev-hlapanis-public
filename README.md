@@ -8,10 +8,10 @@
 
 ```
 .
-├── project-hlapanis/
-│   ├── ch1-struct-data/   Δομημένη έξοδος, API, δοκιμές και μετρήσεις
-│   └── ch2-memory/        Μνήμη, παράθυρο συμφραζομένων, prompt caching, κόστος
-└── email-script/          Τα εργαλεία εξαγωγής και ανωνυμοποίησης των email
+└── project-hlapanis/
+    ├── ch1-struct-data/   Δομημένη έξοδος, API, δοκιμές και μετρήσεις
+    ├── ch2-memory/        Μνήμη, παράθυρο συμφραζομένων, prompt caching, κόστος
+    └── email-script/      Τα εργαλεία εξαγωγής και ανωνυμοποίησης των email
 ```
 
 Οδηγίες εκτέλεσης: [`project-hlapanis/README.md`](project-hlapanis/README.md).
