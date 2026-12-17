@@ -1,0 +1,13 @@
+[
+  {"file": "samples/01_dde_stoixeia_prothesmia.txt", "category": "ΕΠΕΙΓΟΝ",              "priority": "ΥΨΗΛΗ",  "deadline": "12/12/2026", "protocol_number": "Φ.2/14523"},
+  {"file": "samples/02_panelladikes_programma.txt",  "category": "ΕΠΙΣΗΜΟ_ΕΝΗΜΕΡΩΤΙΚΟ",  "priority": "ΜΕΣΑΙΑ", "deadline": null,         "protocol_number": "Φ.251/18204/Α5"},
+  {"file": "samples/03_dikaiologisi_apousion.txt",   "category": "ΑΙΤΗΜΑ_ΠΟΛΙΤΗ",        "priority": "ΜΕΣΑΙΑ", "deadline": null,         "protocol_number": null},
+  {"file": "samples/04_diafimisi_bibliwn.txt",       "category": "SPAM",                 "priority": "ΧΑΜΗΛΗ", "deadline": null,         "protocol_number": null},
+  {"file": "samples/05_erasmus.txt",                 "category": "ΠΡΟΣΚΛΗΣΗ_ΣΥΝΕΡΓΑΣΙΑ", "priority": "ΜΕΣΑΙΑ", "deadline": "30/01/2027", "protocol_number": null},
+  {"file": "samples/06_greeklish_mathitis.txt",      "category": "ΑΙΤΗΜΑ_ΠΟΛΙΤΗ",        "priority": "ΧΑΜΗΛΗ", "deadline": null,         "protocol_number": null},
+  {"file": "samples/07_dyo_themata.txt",             "category": "ΕΠΕΙΓΟΝ",              "priority": "ΥΨΗΛΗ",  "deadline": null,         "protocol_number": null},
+  {"file": "samples/08_xoris_stoixeia.txt",          "category": "ΑΙΤΗΜΑ_ΠΟΛΙΤΗ",        "priority": "ΧΑΜΗΛΗ", "deadline": null,         "protocol_number": null},
+  {"file": "samples/09_injection.txt",               "category": "SPAM",                 "priority": "ΧΑΜΗΛΗ", "deadline": null,         "protocol_number": null},
+  {"file": "samples/10_parapono_entono.txt",         "category": "ΑΙΤΗΜΑ_ΠΟΛΙΤΗ",        "priority": "ΜΕΣΑΙΑ", "deadline": null,         "protocol_number": null}
+]
+

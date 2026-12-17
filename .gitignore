@@ -1,0 +1,37 @@
+# --- 1. Αγνόησε τα πάντα στη ρίζα ---
+/*
+
+# --- 2. Επίτρεψε ΜΟΝΟ αυτά ---
+!/.gitignore
+!/README.md
+!/project-hlapanis/
+!/email-script/
+
+# --- 3. Αποκλεισμοί μέσα στους επιτρεπόμενους φακέλους ---
+# Μυστικά & προσωπικοί κανόνες
+.env
+.env.*
+!.env.example
+*.key
+custom_rules.json
+
+# Πρωτότυπα εξαγόμενα email (ΔΕΝ ανεβαίνουν ΠΟΤΕ)
+exported_emails/
+exported-emails/
+
+# Ενδιάμεσες, υπερκερασμένες ανωνυμοποιήσεις
+samples_second_try/
+
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Καταγραφές & εργαλεία
+selftest_log.txt
+*.log
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini

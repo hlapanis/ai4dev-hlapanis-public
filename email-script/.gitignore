@@ -1,0 +1,19 @@
+# Μυστικά & Ρυθμίσεις
+.env
+.env.*
+!.env.example
+custom_rules.json
+
+# Εξαγόμενα email (πρωτότυπα — ΜΕΝΟΥΝ ΕΚΤΟΣ GIT)
+exported_emails/
+exported-emails/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyCharm / VS Code
+.idea/
+.vscode/
