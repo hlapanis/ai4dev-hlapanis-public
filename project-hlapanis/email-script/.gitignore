@@ -17,3 +17,13 @@ venv/
 # PyCharm / VS Code
 .idea/
 .vscode/
+
+# Φάκελοι δοκιμών: είσοδος και ενδιάμεσα αποτελέσματα.
+# Περιέχουν πραγματικά email, ΜΕΝΟΥΝ ΕΚΤΟΣ GIT.
+test_emails/
+stripped_emails/
+line_emails/
+clean_emails/
+*_line.txt
+*_clean.txt
+*_body.json
